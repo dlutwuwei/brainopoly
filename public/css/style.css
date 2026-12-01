@@ -1311,7 +1311,7 @@ textarea {
 }
 .category-option .segmented {
   display: grid;
-  grid-template-columns: repeat(5, minmax(0, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(70px, 1fr));
   width: 100%;
   gap: 2px;
   padding: 3px;
@@ -4613,9 +4613,6 @@ body.route-game #page-view {
   }
   .char-name {
     font-size: 11px;
-  }
-  .category-option .segmented {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
   }
   .category-option .seg-btn {
     font-size: 12px;
