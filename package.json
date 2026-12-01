@@ -1,0 +1,31 @@
+{
+  "name": "brainopoly",
+  "version": "1.0.0",
+  "main": "server/index.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "start": "npm run build && node --disable-warning=ExperimentalWarning server/index.js"
+  },
+  "keywords": [
+    "game",
+    "education",
+    "threejs",
+    "sqlite",
+    "monopoly"
+  ],
+  "author": "",
+  "license": "ISC",
+  "description": "知识大富翁：面向小学生的 3D 卡通答题棋盘游戏",
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "three": "^0.169.0"
+  },
+  "devDependencies": {
+    "vite": "^8.3.8"
+  }
+}
